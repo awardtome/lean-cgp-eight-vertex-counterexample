@@ -1,0 +1,6 @@
+'ChordalRhombus8.sum_identity' depends on axioms: [propext, Quot.sound]
+'ChordalRhombus8.no_rhombus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChordalRhombus8.no_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChordalRhombus8.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ChordalRhombus8.subset_encoding_inverse' depends on axioms: [propext]
+'ChordalRhombus8.rhombus_conjecture_false' depends on axioms: [propext, Classical.choice, Quot.sound]
